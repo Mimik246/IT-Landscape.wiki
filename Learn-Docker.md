@@ -12,6 +12,6 @@ In dit gedeelte leggen we enkele basis concepten uit dat nodig zijn voor het fat
 
 * _Dockerfile_ = Een tekstbestand dat instructies bevat om een Docker Image te maken, net zoals een Docker Image instructies heeft om een Docker Container te maken. Het bevat stappen dat nodig zijn voor het configueren van de omgeving, de applicatie te bouwen en de Docker Image te maken voor het uitvoeren van de applicatie in een container.
 
-* _Docker hub_ = Docker hub is een repository voor containers dat developers en open scource contributors kunnen gebruiken om container images te delen en zoeken.
+* _Docker hub_ = Docker hub is een repository voor containers dat developers en open scource contributors kunnen gebruiken om container images te delen en zoeken. Docker hub kan ook gebruikt worden door teams of bedrijven om hun eigen openbare of privé repositories op te zetten.
 
 ## Installatie
