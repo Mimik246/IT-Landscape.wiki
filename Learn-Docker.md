@@ -10,7 +10,8 @@ In dit gedeelte leggen we enkele basis concepten uit dat nodig zijn voor het fat
 
 * _Docker Container_ =  Docker Containers zijn uitvoerbare eenheden gemaakt op basis van een Docker Image dat alles bevat om een applicatie te runnen. Docker Containers staan toe een applicatie te runnen in een geïsoleerde omgeving, los van andere containers.
 
-* Dockerfile = Een tekstbestand dat instructies bevat om een Docker Image te maken, net zoals een Docker Image instructies heeft om een Docker Container te maken. Het bevat stappen dat nodig zijn voor het configueren van de omgeving, de applicatie te bouwen en de Docker Image te maken voor het uitvoeren van de applicatie in een container.
+* _Dockerfile_ = Een tekstbestand dat instructies bevat om een Docker Image te maken, net zoals een Docker Image instructies heeft om een Docker Container te maken. Het bevat stappen dat nodig zijn voor het configueren van de omgeving, de applicatie te bouwen en de Docker Image te maken voor het uitvoeren van de applicatie in een container.
 
+* _Docker hub_ = Docker hub is een repository voor containers dat developers en open scource contributors kunnen gebruiken om container images te delen en zoeken.
 
 ## Installatie
