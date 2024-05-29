@@ -14,4 +14,6 @@ In dit gedeelte leggen we enkele basis concepten uit dat nodig zijn voor het fat
 
 * _Docker hub_ = Docker hub is een repository voor containers dat developers en open scource contributors kunnen gebruiken om container images te delen en zoeken. Docker hub kan ook gebruikt worden door teams of bedrijven om hun eigen openbare of privé repositories op te zetten.
 
+* _Docker Compose_ = Docker Compose is een tool voor het Definiëren, beheren en runnen van multi-container applicaties. Het staat toe om verschillende services, netwerkinstellingen, volumes en andere configuratie-opties van je applicatie specifiëren via een YAML file.
+
 ## Installatie
