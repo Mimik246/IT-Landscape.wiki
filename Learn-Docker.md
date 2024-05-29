@@ -20,4 +20,6 @@ In dit gedeelte leggen we enkele basis concepten uit dat nodig zijn voor het fat
 
 ## Docker File
 
+Een Docker file is een essentieel deel om met Docker te kunnen werken. De Docker file is een readonly tekstbestand dat stapgewijs instructies bevat voor het maken en configureren van een Docker Image, deze Docker Image kan daarna gebruikt worden om een Docker container te maken. 
+
 ## Docker Compose
