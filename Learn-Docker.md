@@ -1,6 +1,6 @@
 # Introductie
 
-Wat is Docker? Docker is een software ontworpen voor developers dat hen de mogelijkheid geeft om op lage kosten en makkelijk applicaties te developen, runnen of te verzenden. De applicatie doet dit door de applicatie en zijn nodige dependencies te isoleren in een lichte, zelfstandige omgeving dat men Docker Containers noemen. Na het maken van zo'n container kan men via deze container de applicatie gebruiken op bijna elk systeem waar Docker op geïnstalleerd is.
+Wat is Docker? Docker is een software ontworpen voor developers dat hen de mogelijkheid geeft om op lage kosten en gemakkelijk applicaties te developen, runnen of te verzenden. De applicatie doet dit door de applicatie en zijn nodige dependencies te isoleren in een lichte, zelfstandige omgeving dat men Docker Containers noemen. Na het maken van zo'n container kan men via deze container de applicatie gebruiken op bijna elk systeem waar Docker op geïnstalleerd is.
 
 ### Basis Concepten
 
