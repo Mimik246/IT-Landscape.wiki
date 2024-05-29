@@ -14,8 +14,6 @@ In dit gedeelte leggen we enkele basis concepten uit dat nodig zijn voor het fat
 
 * _Docker hub_ = Docker hub is een repository voor containers dat developers en open scource contributors kunnen gebruiken om container images te delen en zoeken. Docker hub kan ook gebruikt worden door teams of bedrijven om hun eigen openbare of privé repositories op te zetten.
 
-* _Docker Compose_ = Docker Compose is een tool voor het Definiëren, beheren en runnen van multi-container applicaties. Het staat toe om verschillende services, netwerkinstellingen, volumes en andere configuratie-opties van je applicatie specifiëren via een YAML file.
-
 ## Installatie
 
 ## Docker File
@@ -23,3 +21,17 @@ In dit gedeelte leggen we enkele basis concepten uit dat nodig zijn voor het fat
 Een Docker file is een essentieel deel om met Docker te kunnen werken. De Docker file is een readonly tekstbestand dat stapgewijs instructies bevat voor het maken en configureren van een Docker Image, deze Docker Image kan daarna gebruikt worden om een Docker container te maken. 
 
 ## Docker Compose
+
+Docker Compose is een tool voor het definiëren, beheren en runnen van multi-container applicaties. Het staat toe om verschillende services, netwerkinstellingen, volumes en andere configuratie-opties van je applicatie te specifiëren via een yml file. Deze yml file bevat instructies voor welke images nodig zijn, welke poorten gebruikt moeten worden, welke commando's gerunned moeten worden bij het opstarten enzovoort...
+
+Om Docker command te gebruiken worden _Docker Compose_ commands gebruikt. De belangrijkste zijn als volgt:
+
+* _Docker compose up_ = Gebruikt om je Docker Compose te builden, (her)maken en te starten. Deze command start ook verbonden services tenzij de build al aan het runnen is.
+
+* _Docker compose down_ = Stopt de container, netwerken, volumes en images gemaakt door de up command.
+
+***
+
+Om een Docker Compose op te starten moet de yml file in de nodige directory zitten. Men heeft ook een Dockerfile nodig om de nodige image te builden. Nadat beide files in de directory geplaatst zijn kan men simpel weg een compose opstarten door de _Docker compose up --build_ command te gebruiken (De --build is enkel nodig indien de images nog niet aangemaakt zijn, als dit wel het geval is kan dit deel weggelaten worden).
+
+Na dat de compose aangemaakt is kan men ook de _Docker Compose up_ command gebruiken om de build te updaten indien er aanpassingen gemaakt zijn. Om de compose terug te verwijderen kan de _Docker Compose down_ command gerunned worden wanneer de build niet aan het runnen is.
