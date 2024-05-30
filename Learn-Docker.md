@@ -1,6 +1,13 @@
 # Introductie
 
-Wat is Docker? Docker is een software ontworpen voor developers dat hen de mogelijkheid geeft om op lage kosten en gemakkelijk applicaties te developen, runnen of te verzenden. De applicatie doet dit door de applicatie en zijn nodige dependencies te isoleren in een lichte, zelfstandige omgeving dat men Docker Containers noemen. Na het maken van zo'n container kan men via deze container de applicatie gebruiken op bijna elk systeem waar Docker op geïnstalleerd is.
+Wat is Docker?
+Docker is een software ontworpen voor developers dat hen de mogelijkheid geeft om op lage kosten en gemakkelijk applicaties te developen, runnen of te verzenden. De applicatie doet dit door de applicatie en zijn nodige dependencies te isoleren in een lichte, zelfstandige omgeving dat men Docker Containers noemen. Na het maken van zo'n container kan men via deze container de applicatie gebruiken op bijna elk systeem waar Docker op geïnstalleerd is, terwijl dat als men dit in een nieuwe omgeving zet het mogelijks niet werkt of de set-up veel complexer en moeilijker is.
+
+Het concept van containerisatie en process isolatie is al enkele decennia oud. het was echter pas door de opkomst en groei van Docker in 2013 dat dit pas echt populair was omdat Docker een zeer gebruiksvriendelijke manier bied om applicaties te isoleren en runnen.
+
+Welk probleem voorkomen met Docker?
+Het voornamelijkste probleem dat men voorkomt door Docker te gebruiken is dat men makkelijk applicaties kan runnen op verschillende systemen. Als een developer bijvoorbeeld code overzet van een Linux systeem naar een Windows systeem dan kan dit wel eens voor problemen zorgen. Door Docker kunnen we dit dus voorkomen door de applicatie te runnen in een geïsoleerde omgeving.
+Het isoleren van containers voorkomt ook bijvoorbeeld dat kwaadaardige software in een container de andere containers beïnvloed.
 
 ### Basis Concepten
 
@@ -18,7 +25,7 @@ In dit gedeelte leggen we enkele basis concepten uit dat nodig zijn voor het fat
 
 ## Docker File
 
-Een Docker file is een essentieel deel om met Docker te kunnen werken. De Docker file is een readonly tekstbestand dat stapgewijs instructies bevat voor het maken en configureren van een Docker Image, deze Docker Image kan daarna gebruikt worden om een Docker container te maken. 
+Een Docker file is een essentieel deel om met Docker te kunnen werken. De Docker file is een readonly tekstbestand dat stapgewijs instructies bevat voor het maken en configureren van een Docker Image, deze Docker Image kan daarna gebruikt worden om een Docker container te maken.
 
 ## Docker Compose
 
