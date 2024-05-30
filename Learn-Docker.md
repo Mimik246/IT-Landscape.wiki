@@ -9,6 +9,8 @@ Welk probleem voorkomen met Docker?
 Het voornamelijkste probleem dat men voorkomt door Docker te gebruiken is dat men makkelijk applicaties kan runnen op verschillende systemen. Als een developer bijvoorbeeld code overzet van een Linux systeem naar een Windows systeem dan kan dit wel eens voor problemen zorgen. Door Docker kunnen we dit dus voorkomen door de applicatie te runnen in een geïsoleerde omgeving.
 Het isoleren van containers voorkomt ook bijvoorbeeld dat kwaadaardige software in een container de andere containers beïnvloed.
 
+Docker voorkomt ook wat ze in de development wereld noemen 'dependency hell', wat een uitdrukking is voor de frustratie dat software developers kunnen hebben bij het opzetten, downloaden en correct laten werken van de dependencies dat applicaties kunnen hebben.
+
 ### Basis Concepten
 
 In dit gedeelte leggen we enkele basis concepten uit dat nodig zijn voor het fatsoenlijk begrijpen van Docker.
